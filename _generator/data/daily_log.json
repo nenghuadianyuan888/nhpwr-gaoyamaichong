@@ -2,27 +2,10 @@
  {
   "date": "2026-12-27",
   "site": "gy",
-  "count": 3,
-  "ids": [
-   "n09",
-   "n10",
-   "n11"
-  ],
-  "titles": [
-   "半导体处理项目验收纳秒脉冲电源：空载、带载与连续运行清单",
-   "读懂高压脉冲电源的占空比：从波形到工艺窗口",
-   "固态脉冲电源在静电除尘产线上的应用：配置、节拍与验收"
-  ],
-  "urls": [
-   "https://gaoyamaichong.nhpwr.com/news/n09.html",
-   "https://gaoyamaichong.nhpwr.com/en/news/n09.html",
-   "https://gaoyamaichong.nhpwr.com/news/n10.html",
-   "https://gaoyamaichong.nhpwr.com/en/news/n10.html",
-   "https://gaoyamaichong.nhpwr.com/news/n11.html",
-   "https://gaoyamaichong.nhpwr.com/en/news/n11.html",
-   "https://gaoyamaichong.nhpwr.com/news/index.html",
-   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
-  ],
-  "run_at": "2026-12-27 12:37:17 +0800"
+  "count": 0,
+  "ids": [],
+  "titles": [],
+  "urls": [],
+  "run_at": "2026-12-27 12:40:17 +0800"
  }
 ]
