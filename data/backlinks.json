@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-27T23:50:42+08:00",
+  "updated_at": "2026-12-28T00:04:44+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -110,11 +110,68 @@
       "verified_at": "2026-12-27T23:50:42+08:00",
       "error": "submitted; pending editorial review: Submit Your Website for Free | ChipJourney Directory {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Submit Your Website for Free | ChipJourney Direc",
       "kind": "directory_one_time"
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "zearches",
+      "topic_title": "NH POWER High Voltage Pulse",
+      "article_url": "https://gaoyamaichong.nhpwr.com/",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "https://zearches.com/booking.php",
+      "status": "awaiting_email",
+      "link_verified": false,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:34+08:00",
+      "error": "email verification pending: code sent to 18766446695@163.com, confirm at zearches.com/booking.php",
+      "kind": "directory_one_time"
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "yeet.md",
+      "topic_title": "固态脉冲电源在静电除尘产线上的应用：配置、节拍与验收",
+      "article_url": "https://gaoyamaichong.nhpwr.com/news/n11.html",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "https://yeet.md/s/yCEzkYAr",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:37+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "rentry.org",
+      "topic_title": "固态脉冲电源在静电除尘产线上的应用：配置、节拍与验收",
+      "article_url": "https://gaoyamaichong.nhpwr.com/news/n11.html",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "https://rentry.org/ft9mwcf7",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:41+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "markdown.page",
+      "topic_title": "固态脉冲电源在静电除尘产线上的应用：配置、节拍与验收",
+      "article_url": "https://gaoyamaichong.nhpwr.com/news/n11.html",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "https://markdown.page/wJ7fFWn8",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:44+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 7,
-    "published": 5,
+    "total": 11,
+    "published": 8,
     "submitted_unverified": 1,
     "failed": 1,
     "platforms": [
@@ -124,7 +181,8 @@
       "meweblink",
       "rentry.org",
       "terralink",
-      "yeet.md"
+      "yeet.md",
+      "zearches"
     ]
   }
 }
