@@ -24,5 +24,31 @@
    "https://gaoyamaichong.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-27 12:40:17 +0800"
+ },
+ {
+  "date": "2026-12-28",
+  "site": "gy",
+  "count": 3,
+  "ids": [
+   "n12",
+   "n13",
+   "n14"
+  ],
+  "titles": [
+   "固态脉冲电源选大不选小？等离子体刻蚀的余量、冷却与进线平衡",
+   "等离子体推进产线预防性维护：高压脉冲电源该多久查一次",
+   "DBD 等离子体放电电源改造：从直流到双极性高压脉冲电源的收益与注意点"
+  ],
+  "urls": [
+   "https://gaoyamaichong.nhpwr.com/news/n12.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n12.html",
+   "https://gaoyamaichong.nhpwr.com/news/n13.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n13.html",
+   "https://gaoyamaichong.nhpwr.com/news/n14.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n14.html",
+   "https://gaoyamaichong.nhpwr.com/news/index.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-28 10:46:15 +0800"
  }
 ]
