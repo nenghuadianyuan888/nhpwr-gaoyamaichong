@@ -154,5 +154,83 @@
   "ck": "apply|0|bphv|2|2",
   "sid": "bphv",
   "scene": "DBD 等离子体放电"
+ },
+ {
+  "id": "n15",
+  "date": "2026-12-29",
+  "cat": "技术文章",
+  "img": "p26",
+  "title": "电子束自动化改造：高压脉冲电源外部触发与联锁信号说明",
+  "summary": "电子束进行数字化改造时，高压脉冲电源能提供哪些数据、如何上传，需要提前确认。",
+  "body": [
+   "电子束进行数字化改造时，高压脉冲电源能提供哪些数据、如何上传，需要提前确认。",
+   "电子束的典型难点在于加速电压稳定度与保护速度。如果处理不好，通常会表现为打火、电压波动、束流不稳。",
+   "针对这类需求，可参考NH-HV系列：NH-HV 系列高压脉冲电源覆盖 1 kV–150 kV 电压档位，由高压脉冲变压器升压与固态开关组合而成，支持单极性与双极性输出，内置打火检测与微秒级快速关断保护，适用于等离子体放电、静电除尘、加速器、离子注入与激光泵浦等高压脉冲负载。该系列在结构上强调波形与参数可调与高压绝缘结构，典型参数如「输出峰值电流：按工况与负载阻抗定制」「控制与通讯：触摸屏 + RS485/Modbus + 外部触发接口」。",
+   "以输出 5 kV、重复频率 100 Hz、脉宽 50 μs 为例：占空比约 0.5%，若峰值电流 5 A，则平均功率约 0.12 kW、单脉冲能量约 1.25 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HV 系列中选择 10 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "如果产线需要记录每件产品的电流、电压与报警，建议选择带历史数据或通讯上传功能的机型，并明确数据刷新周期。电源输出端靠近负载布置，采用低电感同轴输出并设打火快速关断，避免上 MES 时才发现接口不够用。",
+   "文中给出的区间为工程经验参考，最终参数以双方确认的技术协议为准。需要进一步核算时，可提供工件面积、电压、电流与节拍等条件，由济南能华机电工程师协助确认。"
+  ],
+  "en_title": "RS485, Ethernet and trigger signals for a High Voltage Pulse Power Supply",
+  "en_summary": "Electron beam is a typical application for the High Voltage Pulse Power Supply. The main requirement is pulse frequency, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Electron beam is a typical application for the High Voltage Pulse Power Supply. The main requirement is pulse frequency, while common field issues include uneven results between batches.",
+   "The NH-HV series covers 1 kV to 150 kV with a high-voltage pulse transformer and solid-state switches. Single-polarity and bipolar outputs, arc detection and fast shutdown protection suit plasma discharge, electrostatic precipitators, accelerators, ion implantation and laser pumping.",
+   "With a 5 kV output at 100 Hz and 50 µs pulses (0.5% duty), a 5 A peak gives about 0.12 kW average and 1.25 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "comm|8|hv|3|0",
+  "sid": "hv",
+  "scene": "电子束"
+ },
+ {
+  "id": "n16",
+  "date": "2026-12-29",
+  "cat": "行业应用",
+  "img": "p18",
+  "title": "占空比与能耗：高压脉冲电源在工业废水处理的省电逻辑",
+  "summary": "谈高压脉冲电源的节能效果，离不开工业废水处理的实际负载特性。下面从能耗构成说起。",
+  "body": [
+   "谈高压脉冲电源的节能效果，离不开工业废水处理的实际负载特性。下面从能耗构成说起。",
+   "在工业废水处理中，工艺人员最关心的指标是放电效率与电极寿命；一旦参数与负载不匹配，容易出现电极结垢、放电不稳定、处理能耗高。",
+   "以NH-HV系列高压脉冲电源为例：NH-HV 系列高压脉冲电源覆盖 1 kV–150 kV 电压档位，由高压脉冲变压器升压与固态开关组合而成，支持单极性与双极性输出，内置打火检测与微秒级快速关断保护，适用于等离子体放电、静电除尘、加速器、离子注入与激光泵浦等高压脉冲负载。其特点包括高压绝缘结构、多重保护；参数方面，脉冲频率：1 Hz–100 kHz（按机型），冷却方式：强迫风冷 / 油浸自冷。具体型号可按工况进一步确认。",
+   "以输出 10 kV、重复频率 200 Hz、脉宽 20 μs 为例：占空比约 0.4%，若峰值电流 20 A，则平均功率约 0.8 kW、单脉冲能量约 4.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HV 系列中选择 10 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "能耗的大头往往在平均电流和槽压上，功率余量的合理设置能减少无效发热。把高压脉冲电源的平均功率、冷却电费与药剂消耗放在同一张表里比较，才能看出真实收益。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合工业废水处理工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Where the energy goes with a High Voltage Pulse Power Supply in Industrial wastewater treatment",
+  "en_summary": "Industrial wastewater treatment is a typical application for the High Voltage Pulse Power Supply. The main requirement is power margin, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Industrial wastewater treatment is a typical application for the High Voltage Pulse Power Supply. The main requirement is power margin, while common field issues include process drift and extra heat in the tank.",
+   "The NH-HV series covers 1 kV to 150 kV with a high-voltage pulse transformer and solid-state switches. Single-polarity and bipolar outputs, arc detection and fast shutdown protection suit plasma discharge, electrostatic precipitators, accelerators, ion implantation and laser pumping.",
+   "With a 10 kV output at 200 Hz and 20 µs pulses (0.4% duty), a 20 A peak gives about 0.8 kW average and 4.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "energy|16|hv|3|2",
+  "sid": "hv",
+  "scene": "工业废水处理"
+ },
+ {
+  "id": "n17",
+  "date": "2026-12-29",
+  "cat": "选型指南",
+  "img": "p25",
+  "title": "高压脉冲电场项目验收双极性高压脉冲电源：空载、带载与连续运行清单",
+  "summary": "高压脉冲电场采购双极性高压脉冲电源，技术协议写得越具体，到货后越少扯皮。以下是围绕场强均匀性与温升控制需要写清的条款。",
+  "body": [
+   "高压脉冲电场采购双极性高压脉冲电源，技术协议写得越具体，到货后越少扯皮。以下是围绕场强均匀性与温升控制需要写清的条款。",
+   "高压脉冲电场对电源的核心要求是场强均匀性与温升控制，现场常见的问题是局部击穿、处理温度高、批次一致性差。",
+   "以NH-BHV系列双极性高压脉冲电源为例：NH-BHV 系列双极性高压脉冲电源输出正负对称或不对称的高压脉冲，幅值独立可调，适用于介质阻挡放电、等离子体清洗、真空镀膜偏压与材料表面改性等需要正负交替高压的工艺。其特点包括脉冲串模式、高压换向拓扑；参数方面，控制方式：触摸屏 + 外部触发，脉冲频率：50 Hz–50 kHz。具体型号可按工况进一步确认。",
+   "以输出 5 kV、重复频率 200 Hz、脉宽 20 μs 为例：占空比约 0.4%，若峰值电流 10 A，则平均功率约 0.2 kW、单脉冲能量约 1.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-BHV 系列中选择 ±5 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "到厂验收可按三步做：① 空载通电，检查面板、保护与通讯；② 带假负载或实际负载，核对占空比与波形；③ 连续运行数小时，记录温升与稳定性。按极板间距与处理时间设置电压和脉冲宽度，并做好冷却，验收记录由双方签字确认。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合高压脉冲电场工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Acceptance testing of a Bipolar High Voltage Pulse Power Supply for Pulsed electric field processing",
+  "en_summary": "Pulsed electric field processing is a typical application for the Bipolar High Voltage Pulse Power Supply. The main requirement is duty cycle, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Pulsed electric field processing is a typical application for the Bipolar High Voltage Pulse Power Supply. The main requirement is duty cycle, while common field issues include uneven results between batches.",
+   "The NH-BHV bipolar high voltage series delivers symmetric or asymmetric positive/negative high voltage pulses with independent amplitude for DBD, plasma cleaning, PVD bias and surface modification.",
+   "With a 5 kV output at 200 Hz and 20 µs pulses (0.4% duty), a 10 A peak gives about 0.2 kW average and 1.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "spec|19|bphv|2|3",
+  "sid": "bphv",
+  "scene": "高压脉冲电场"
  }
 ]

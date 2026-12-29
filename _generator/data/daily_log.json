@@ -50,5 +50,31 @@
    "https://gaoyamaichong.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-28 10:46:15 +0800"
+ },
+ {
+  "date": "2026-12-29",
+  "site": "gy",
+  "count": 3,
+  "ids": [
+   "n15",
+   "n16",
+   "n17"
+  ],
+  "titles": [
+   "电子束自动化改造：高压脉冲电源外部触发与联锁信号说明",
+   "占空比与能耗：高压脉冲电源在工业废水处理的省电逻辑",
+   "高压脉冲电场项目验收双极性高压脉冲电源：空载、带载与连续运行清单"
+  ],
+  "urls": [
+   "https://gaoyamaichong.nhpwr.com/news/n15.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n15.html",
+   "https://gaoyamaichong.nhpwr.com/news/n16.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n16.html",
+   "https://gaoyamaichong.nhpwr.com/news/n17.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n17.html",
+   "https://gaoyamaichong.nhpwr.com/news/index.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-29 12:37:11 +0800"
  }
 ]
