@@ -232,5 +232,83 @@
   "ck": "spec|19|bphv|2|3",
   "sid": "bphv",
   "scene": "高压脉冲电场"
+ },
+ {
+  "id": "n18",
+  "date": "2026-12-30",
+  "cat": "行业应用",
+  "img": "p21",
+  "title": "高压脉冲电源在等离子体推进产线上的应用：配置、节拍与验收",
+  "summary": "高压脉冲电源在等离子体推进产线上的价值，不只体现在参数表上，更体现在良率、节拍和能耗的综合表现。",
+  "body": [
+   "高压脉冲电源在等离子体推进产线上的价值，不只体现在参数表上，更体现在良率、节拍和能耗的综合表现。",
+   "等离子体推进对电源的核心要求是脉冲重复性与同步精度，现场常见的问题是点火不稳定、触发抖动、多路同步困难。",
+   "NH-HV系列的定位可以概括为：NH-HV 系列高压脉冲电源覆盖 1 kV–150 kV 电压档位，由高压脉冲变压器升压与固态开关组合而成，支持单极性与双极性输出，内置打火检测与微秒级快速关断保护，适用于等离子体放电、静电除尘、加速器、离子注入与激光泵浦等高压脉冲负载。选型时重点核对高压绝缘结构与波形与参数可调，并对照「脉冲频率：1 Hz–100 kHz（按机型）」「输出电压：1–150 kV（分档可选）」等指标。",
+   "以输出 30 kV、重复频率 100 Hz、脉宽 20 μs 为例：占空比约 0.2%，若峰值电流 50 A，则平均功率约 3.0 kW、单脉冲能量约 30.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HV 系列中选择 30 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "在等离子体推进产线落地高压脉冲电源，通常按三步推进：先确认工艺窗口和工件条件，再匹配电源规格，最后用小批量试产验证。采用带外部触发和同步输出的高压脉冲源，光耦隔离触发信号，是控制风险的关键一步。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合等离子体推进工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Applying a High Voltage Pulse Power Supply to Plasma thruster: configuration and acceptance",
+  "en_summary": "Plasma thruster is a typical application for the High Voltage Pulse Power Supply. The main requirement is peak current, while common field issues include reproducibility problems when parameters are copied from another line.",
+  "en_body": [
+   "Plasma thruster is a typical application for the High Voltage Pulse Power Supply. The main requirement is peak current, while common field issues include reproducibility problems when parameters are copied from another line.",
+   "The NH-HV series covers 1 kV to 150 kV with a high-voltage pulse transformer and solid-state switches. Single-polarity and bipolar outputs, arc detection and fast shutdown protection suit plasma discharge, electrostatic precipitators, accelerators, ion implantation and laser pumping.",
+   "With a 30 kV output at 100 Hz and 20 µs pulses (0.2% duty), a 50 A peak gives about 3.0 kW average and 30.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "apply|18|hv|0|2",
+  "sid": "hv",
+  "scene": "等离子体推进"
+ },
+ {
+  "id": "n19",
+  "date": "2026-12-30",
+  "cat": "选型指南",
+  "img": "p18",
+  "title": "高压脉冲发生器到厂验收：DBD 等离子体放电工况下怎么测占空比与波形",
+  "summary": "DBD 等离子体放电采购高压脉冲发生器，技术协议写得越具体，到货后越少扯皮。以下是围绕放电均匀性与介质板耐压需要写清的条款。",
+  "body": [
+   "DBD 等离子体放电采购高压脉冲发生器，技术协议写得越具体，到货后越少扯皮。以下是围绕放电均匀性与介质板耐压需要写清的条款。",
+   "在DBD 等离子体放电中，工艺人员最关心的指标是放电均匀性与介质板耐压；一旦参数与负载不匹配，容易出现放电丝化、介质板击穿、局部温升。",
+   "针对这类需求，可参考NH-HVG系列：NH-HVG 系列高压脉冲发生器是面向系统集成与实验室的高压脉冲源模块，输出 1 kV–30 kV，支持面板设定、外部触发与同步输出，可作为等离子体电源、加速器前端与测试台的核心脉冲单元，也可多台并联扩展。该系列在结构上强调模块化结构与多重保护，典型参数如「输出功率：按机型」「输出电压：1–30 kV（按机型）」。",
+   "以输出 10 kV、重复频率 2000 Hz、脉宽 2 μs 为例：占空比约 0.4%，若峰值电流 5 A，则平均功率约 0.2 kW、单脉冲能量约 0.1 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HVG 系列中选择 10 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "验收时容易被忽略的是保护动作与恢复：建议在停电、缺水（水冷机型）或模拟打火时观察保护是否及时动作、恢复是否正常。按气隙与介质厚度确定电压，用较高频率降低单脉冲能量；同时确认资料齐全，包括说明书、合格证与接线图。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合DBD 等离子体放电工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Acceptance testing of a High Voltage Pulse Generator for Dielectric barrier discharge (DBD)",
+  "en_summary": "Dielectric barrier discharge (DBD) is a typical application for the High Voltage Pulse Generator. The main requirement is duty cycle, while common field issues include reproducibility problems when parameters are copied from another line.",
+  "en_body": [
+   "Dielectric barrier discharge (DBD) is a typical application for the High Voltage Pulse Generator. The main requirement is duty cycle, while common field issues include reproducibility problems when parameters are copied from another line.",
+   "The NH-HVG high voltage pulse generator is a modular pulse source for system integration and laboratories: 1 kV to 30 kV, front-panel setting, external trigger and sync output, stackable for higher output.",
+   "With a 10 kV output at 2000 Hz and 2 µs pulses (0.4% duty), a 5 A peak gives about 0.2 kW average and 0.1 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "spec|0|hvg|1|3",
+  "sid": "hvg",
+  "scene": "DBD 等离子体放电"
+ },
+ {
+  "id": "n20",
+  "date": "2026-12-30",
+  "cat": "技术文章",
+  "img": "p26",
+  "title": "医疗灭菌该用高压脉冲发生器还是普通直流电源？对比适用边界",
+  "summary": "医疗灭菌到底该用高压脉冲发生器还是传统直流电源？这个问题没有统一答案，关键看等离子体均匀性与温度控制的要求。",
+  "body": [
+   "医疗灭菌到底该用高压脉冲发生器还是传统直流电源？这个问题没有统一答案，关键看等离子体均匀性与温度控制的要求。",
+   "做好医疗灭菌的关键，是围绕等离子体均匀性与温度控制把电源参数与负载特性、冷却及外部条件放在一起考虑，否则低温灭菌不彻底、灭菌剂残留、放电不均就会反复出现。",
+   "以NH-HVG系列高压脉冲发生器为例：NH-HVG 系列高压脉冲发生器是面向系统集成与实验室的高压脉冲源模块，输出 1 kV–30 kV，支持面板设定、外部触发与同步输出，可作为等离子体电源、加速器前端与测试台的核心脉冲单元，也可多台并联扩展。其特点包括外部触发同步、模块化结构；参数方面，触发接口：外部触发输入 / 同步输出，脉冲宽度：100 ns–1 ms。具体型号可按工况进一步确认。",
+   "以输出 20 kV、重复频率 100 Hz、脉宽 50 μs 为例：占空比约 0.5%，若峰值电流 200 A，则平均功率约 20.0 kW、单脉冲能量约 200.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HVG 系列中选择 30 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "与传统直流电源相比，高压脉冲发生器多了频率、脉宽、占空比等可调量，能把能量按时间切开，对等离子体均匀性与温度控制更有利，但电源成本、调试要求和维护能力也要相应跟上。",
+   "如果项目正在选型或改造阶段，建议先把等离子体均匀性与温度控制相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "Is a High Voltage Pulse Generator worth upgrading for Plasma sterilization?",
+  "en_summary": "Plasma sterilization is a typical application for the High Voltage Pulse Generator. The main requirement is duty cycle, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Plasma sterilization is a typical application for the High Voltage Pulse Generator. The main requirement is duty cycle, while common field issues include uneven results between batches.",
+   "The NH-HVG high voltage pulse generator is a modular pulse source for system integration and laboratories: 1 kV to 30 kV, front-panel setting, external trigger and sync output, stackable for higher output.",
+   "With a 20 kV output at 100 Hz and 50 µs pulses (0.5% duty), a 200 A peak gives about 20.0 kW average and 200.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "compare|14|hvg|1|2",
+  "sid": "hvg",
+  "scene": "医疗灭菌"
  }
 ]

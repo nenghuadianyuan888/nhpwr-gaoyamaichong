@@ -76,5 +76,31 @@
    "https://gaoyamaichong.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-29 12:37:11 +0800"
+ },
+ {
+  "date": "2026-12-30",
+  "site": "gy",
+  "count": 3,
+  "ids": [
+   "n18",
+   "n19",
+   "n20"
+  ],
+  "titles": [
+   "高压脉冲电源在等离子体推进产线上的应用：配置、节拍与验收",
+   "高压脉冲发生器到厂验收：DBD 等离子体放电工况下怎么测占空比与波形",
+   "医疗灭菌该用高压脉冲发生器还是普通直流电源？对比适用边界"
+  ],
+  "urls": [
+   "https://gaoyamaichong.nhpwr.com/news/n18.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n18.html",
+   "https://gaoyamaichong.nhpwr.com/news/n19.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n19.html",
+   "https://gaoyamaichong.nhpwr.com/news/n20.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n20.html",
+   "https://gaoyamaichong.nhpwr.com/news/index.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-30 11:27:02 +0800"
  }
 ]
