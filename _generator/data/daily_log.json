@@ -102,5 +102,31 @@
    "https://gaoyamaichong.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-30 11:27:02 +0800"
+ },
+ {
+  "date": "2026-12-31",
+  "site": "gy",
+  "count": 3,
+  "ids": [
+   "n21",
+   "n22",
+   "n23"
+  ],
+  "titles": [
+   "半导体处理电源升级为双极性高压脉冲电源：电费、药剂与良率的综合账",
+   "高压脉冲发生器从一台到多台：DBD 等离子体放电产线扩容的电源配置思路",
+   "DBD 等离子体放电电源升级：固态脉冲电源值不值得换？算清峰值电流这笔账"
+  ],
+  "urls": [
+   "https://gaoyamaichong.nhpwr.com/news/n21.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n21.html",
+   "https://gaoyamaichong.nhpwr.com/news/n22.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n22.html",
+   "https://gaoyamaichong.nhpwr.com/news/n23.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n23.html",
+   "https://gaoyamaichong.nhpwr.com/news/index.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-31 11:37:47 +0800"
  }
 ]

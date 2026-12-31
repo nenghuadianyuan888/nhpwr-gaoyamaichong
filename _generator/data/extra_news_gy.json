@@ -310,5 +310,83 @@
   "ck": "compare|14|hvg|1|2",
   "sid": "hvg",
   "scene": "医疗灭菌"
+ },
+ {
+  "id": "n21",
+  "date": "2026-12-31",
+  "cat": "行业应用",
+  "img": "p18",
+  "title": "半导体处理电源升级为双极性高压脉冲电源：电费、药剂与良率的综合账",
+  "summary": "半导体处理改造为双极性高压脉冲电源后到底能省多少电？需要把电源损耗、槽液温升和药剂消耗放在一起算。",
+  "body": [
+   "半导体处理改造为双极性高压脉冲电源后到底能省多少电？需要把电源损耗、槽液温升和药剂消耗放在一起算。",
+   "做好半导体处理的关键，是围绕工艺一致性与颗粒控制把电源参数与负载特性、冷却及外部条件放在一起考虑，否则放电不均、晶圆损伤、颗粒超标就会反复出现。",
+   "针对这类需求，可参考NH-BHV系列：NH-BHV 系列双极性高压脉冲电源输出正负对称或不对称的高压脉冲，幅值独立可调，适用于介质阻挡放电、等离子体清洗、真空镀膜偏压与材料表面改性等需要正负交替高压的工艺。该系列在结构上强调正负独立调幅与脉冲串模式，典型参数如「脉冲宽度：1 μs–1 ms」「输出电压：±1 kV–±50 kV（按机型）」。",
+   "以输出 10 kV、重复频率 100 Hz、脉宽 5 μs 为例：占空比约 0.05%，若峰值电流 500 A，则平均功率约 2.5 kW、单脉冲能量约 25.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-BHV 系列中选择 ±10 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "能耗的大头往往在平均电流和槽压上，占空比的合理设置能减少无效发热。把双极性高压脉冲电源的平均功率、冷却电费与药剂消耗放在同一张表里比较，才能看出真实收益。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合半导体处理工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Where the energy goes with a Bipolar High Voltage Pulse Power Supply in Semiconductor processing",
+  "en_summary": "Semiconductor processing is a typical application for the Bipolar High Voltage Pulse Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Semiconductor processing is a typical application for the Bipolar High Voltage Pulse Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+   "The NH-BHV bipolar high voltage series delivers symmetric or asymmetric positive/negative high voltage pulses with independent amplitude for DBD, plasma cleaning, PVD bias and surface modification.",
+   "With a 10 kV output at 100 Hz and 5 µs pulses (0.05% duty), a 500 A peak gives about 2.5 kW average and 25.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "energy|15|bphv|2|0",
+  "sid": "bphv",
+  "scene": "半导体处理"
+ },
+ {
+  "id": "n22",
+  "date": "2026-12-31",
+  "cat": "选型指南",
+  "img": "p2",
+  "title": "高压脉冲发生器从一台到多台：DBD 等离子体放电产线扩容的电源配置思路",
+  "summary": "DBD 等离子体放电产能提升后，高压脉冲发生器的选型余量、进线容量和冷却方式都要跟着重新评估。",
+  "body": [
+   "DBD 等离子体放电产能提升后，高压脉冲发生器的选型余量、进线容量和冷却方式都要跟着重新评估。",
+   "在DBD 等离子体放电中，工艺人员最关心的指标是放电均匀性与介质板耐压；一旦参数与负载不匹配，容易出现放电丝化、介质板击穿、局部温升。",
+   "针对这类需求，可参考NH-HVG系列：NH-HVG 系列高压脉冲发生器是面向系统集成与实验室的高压脉冲源模块，输出 1 kV–30 kV，支持面板设定、外部触发与同步输出，可作为等离子体电源、加速器前端与测试台的核心脉冲单元，也可多台并联扩展。该系列在结构上强调接口丰富与多重保护，典型参数如「脉冲宽度：100 ns–1 ms」「冷却方式：强迫风冷」。",
+   "以输出 10 kV、重复频率 200 Hz、脉宽 20 μs 为例：占空比约 0.4%，若峰值电流 10 A，则平均功率约 0.4 kW、单脉冲能量约 2.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HVG 系列中选择 10 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "扩容前先算三笔账：现有高压脉冲发生器的额定容量与峰值能力还能不能覆盖新增产能；放电均匀性与介质板耐压是否仍然满足；冷却、进线和配电容量是否跟得上。按气隙与介质厚度确定电压，用较高频率降低单脉冲能量，再选择并联一台、更换大机型或分区供电。",
+   "如果项目正在选型或改造阶段，建议先把放电均匀性与介质板耐压相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "Adding capacity with a High Voltage Pulse Generator in Dielectric barrier discharge (DBD)",
+  "en_summary": "Dielectric barrier discharge (DBD) is a typical application for the High Voltage Pulse Generator. The main requirement is cooling method, while common field issues include reproducibility problems when parameters are copied from another line.",
+  "en_body": [
+   "Dielectric barrier discharge (DBD) is a typical application for the High Voltage Pulse Generator. The main requirement is cooling method, while common field issues include reproducibility problems when parameters are copied from another line.",
+   "The NH-HVG high voltage pulse generator is a modular pulse source for system integration and laboratories: 1 kV to 30 kV, front-panel setting, external trigger and sync output, stackable for higher output.",
+   "With a 10 kV output at 200 Hz and 20 µs pulses (0.4% duty), a 10 A peak gives about 0.4 kW average and 2.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "expand|0|hvg|1|2",
+  "sid": "hvg",
+  "scene": "DBD 等离子体放电"
+ },
+ {
+  "id": "n23",
+  "date": "2026-12-31",
+  "cat": "技术文章",
+  "img": "p23",
+  "title": "DBD 等离子体放电电源升级：固态脉冲电源值不值得换？算清峰值电流这笔账",
+  "summary": "同样是给DBD 等离子体放电供电，固态脉冲电源和普通直流电源输出的是完全不同的波形，工艺结果自然也不同。",
+  "body": [
+   "同样是给DBD 等离子体放电供电，固态脉冲电源和普通直流电源输出的是完全不同的波形，工艺结果自然也不同。",
+   "DBD 等离子体放电的典型难点在于放电均匀性与介质板耐压。如果处理不好，通常会表现为放电丝化、介质板击穿、局部温升。",
+   "针对这类需求，可参考NH-SS系列：NH-SS 系列固态脉冲电源采用固态 Marx 与 LTD 堆叠拓扑，以 IGBT / SiC 器件替代真空管与闸流管，具有寿命长、重复频率高、免维护、结构紧凑等特点，适用于纳秒/微秒脉冲、等离子体、加速器与激光等高频次脉冲场合。该系列在结构上强调固态开关与紧凑无油，典型参数如「输出功率：按脉冲能量与重复频率」「输出电压：10–100 kV（按机型）」。",
+   "以输出 80 kV、重复频率 5000 Hz、脉宽 1 μs 为例：占空比约 0.5%，若峰值电流 5 A，则平均功率约 2.0 kW、单脉冲能量约 0.4 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-SS 系列中选择 100 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "与传统直流电源相比，固态脉冲电源多了频率、脉宽、占空比等可调量，能把能量按时间切开，对放电均匀性与介质板耐压更有利，但电源成本、调试要求和维护能力也要相应跟上。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合DBD 等离子体放电工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Solid-State Pulse Power Supply vs DC power supply for Dielectric barrier discharge (DBD): key differences",
+  "en_summary": "Dielectric barrier discharge (DBD) is a typical application for the Solid-State Pulse Power Supply. The main requirement is peak current, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Dielectric barrier discharge (DBD) is a typical application for the Solid-State Pulse Power Supply. The main requirement is peak current, while common field issues include process drift and extra heat in the tank.",
+   "The NH-SS solid-state series uses Marx and LTD stack topologies with IGBT/SiC devices instead of vacuum tubes or thyratrons: long life, high repetition rate, maintenance-free and compact.",
+   "With a 80 kV output at 5000 Hz and 1 µs pulses (0.5% duty), a 5 A peak gives about 2.0 kW average and 0.4 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "compare|0|ss|2|1",
+  "sid": "ss",
+  "scene": "DBD 等离子体放电"
  }
 ]
