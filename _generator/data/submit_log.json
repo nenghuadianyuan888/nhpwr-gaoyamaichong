@@ -58,5 +58,15 @@
   },
   "bing": {},
   "time": "2026-12-31 20:40:17"
+ },
+ {
+  "host": "gaoyamaichong.nhpwr.com",
+  "urls": 8,
+  "indexnow": {
+   "status": 200,
+   "body": ""
+  },
+  "bing": {},
+  "time": "2027-01-01 11:51:24"
  }
 ]

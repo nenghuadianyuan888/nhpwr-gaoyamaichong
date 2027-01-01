@@ -84388,5 +84388,86 @@
   "sid": "hv",
   "scene": "材料表面改性",
   "kw": "20kV 200A Marx 高压脉冲电源"
+ },
+ {
+  "id": "n3024",
+  "date": "2027-01-01",
+  "cat": "选型指南",
+  "img": "p17",
+  "title": "双极性高压双极性脉冲电源哪家好：从等离子体推进工况表到占空比的选型清单",
+  "summary": "双极性高压双极性脉冲电源哪家好：等离子体推进采购纳秒脉冲电源，技术协议写得越具体，到货后越少扯皮。以下是围绕脉冲重复性与同步精度需要写清的条款。",
+  "body": [
+   "双极性高压双极性脉冲电源哪家好：等离子体推进采购纳秒脉冲电源，技术协议写得越具体，到货后越少扯皮。以下是围绕脉冲重复性与同步精度需要写清的条款。",
+   "等离子体推进对电源的核心要求是脉冲重复性与同步精度，现场常见的问题是点火不稳定、触发抖动、多路同步困难。",
+   "针对这类需求，可参考NH-NS系列：NH-NS 系列纳秒脉冲电源输出脉宽 10 ns–500 ns、上升沿小于 50 ns，采用固态 Marx 与同轴输出设计，适用于介质阻挡放电（DBD）等离子体、等离子刻蚀、电化学加工、电火花加工与加速器等对陡沿和短脉宽有要求的场合。该系列在结构上强调陡上升沿与脉冲串模式，典型参数如「控制方式：触摸屏 + 外部触发 / 同步」「重复频率：单次–2 kHz（按机型）」。",
+   "以输出 50 kV、重复频率 500 Hz、脉宽 5 μs 为例：占空比约 0.25%，若峰值电流 50 A，则平均功率约 6.25 kW、单脉冲能量约 12.5 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-NS 系列中选择 60 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "技术协议建议写明：额定功率、输出电压、平均与峰值电流、占空比范围、波形与极性、冷却方式、保护功能、通讯接口、验收方法与质保期。采用带外部触发和同步输出的高压脉冲源，光耦隔离触发信号；并注明参数以合同技术协议为准。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合等离子体推进工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Specifying a Nanosecond Pulse Power Supply for Plasma thruster: contract and acceptance checklist",
+  "en_summary": "Plasma thruster is a typical application for the Nanosecond Pulse Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Plasma thruster is a typical application for the Nanosecond Pulse Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+   "The NH-NS nanosecond series delivers 10–500 ns pulses with rise time below 50 ns using solid-state Marx topology and coaxial output, for DBD plasma, plasma etching, ECM, EDM and accelerator applications.",
+   "With a 50 kV output at 500 Hz and 5 µs pulses (0.25% duty), a 50 A peak gives about 6.25 kW average and 12.5 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|双极性高压双极性脉冲电源哪家好",
+  "sid": "ns",
+  "scene": "等离子体推进",
+  "kw": "双极性高压双极性脉冲电源哪家好"
+ },
+ {
+  "id": "n3025",
+  "date": "2027-01-01",
+  "cat": "选型指南",
+  "img": "p2",
+  "title": "双极性高压微秒脉冲电源型号：材料表面改性工况下的保护阈值核算与NH-BHV系列选型要点",
+  "summary": "双极性高压微秒脉冲电源型号：双极性高压脉冲电源到厂后怎么验收？结合材料表面改性的实际工况，建议从空载、带载到连续运行分三步确认。",
+  "body": [
+   "双极性高压微秒脉冲电源型号：双极性高压脉冲电源到厂后怎么验收？结合材料表面改性的实际工况，建议从空载、带载到连续运行分三步确认。",
+   "材料表面改性的典型难点在于改性均匀性与处理深度。如果处理不好，通常会表现为改性层不均、局部过热、处理时间长。",
+   "以NH-BHV系列双极性高压脉冲电源为例：NH-BHV 系列双极性高压脉冲电源输出正负对称或不对称的高压脉冲，幅值独立可调，适用于介质阻挡放电、等离子体清洗、真空镀膜偏压与材料表面改性等需要正负交替高压的工艺。其特点包括外部同步、高压换向拓扑；参数方面，输出电压：±1 kV–±50 kV（按机型），脉冲频率：50 Hz–50 kHz。具体型号可按工况进一步确认。",
+   "以输出 20 kV、重复频率 2000 Hz、脉宽 10 μs 为例：占空比约 2%，若峰值电流 50 A，则平均功率约 20.0 kW、单脉冲能量约 10.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-BHV 系列中选择 ±30 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "验收时容易被忽略的是保护动作与恢复：建议在停电、缺水（水冷机型）或模拟打火时观察保护是否及时动作、恢复是否正常。依据材料与深度要求选择等离子体浸没注入或离子渗氮脉冲参数；同时确认资料齐全，包括说明书、合格证与接线图。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合材料表面改性工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Specifying a Bipolar High Voltage Pulse Power Supply for Surface modification: contract and acceptance checklist",
+  "en_summary": "Surface modification is a typical application for the Bipolar High Voltage Pulse Power Supply. The main requirement is protection threshold, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Surface modification is a typical application for the Bipolar High Voltage Pulse Power Supply. The main requirement is protection threshold, while common field issues include process drift and extra heat in the tank.",
+   "The NH-BHV bipolar high voltage series delivers symmetric or asymmetric positive/negative high voltage pulses with independent amplitude for DBD, plasma cleaning, PVD bias and surface modification.",
+   "With a 20 kV output at 2000 Hz and 10 µs pulses (2% duty), a 50 A peak gives about 20.0 kW average and 10.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|双极性高压微秒脉冲电源型号",
+  "sid": "bphv",
+  "scene": "材料表面改性",
+  "kw": "双极性高压微秒脉冲电源型号"
+ },
+ {
+  "id": "n3026",
+  "date": "2027-01-01",
+  "cat": "选型指南",
+  "img": "p17",
+  "title": "100kV 10A 高压双极性脉冲电源：从电子束工况表到占空比的选型清单",
+  "summary": "100kV 10A 高压双极性脉冲电源：在电子束项目里，高压脉冲电源的选型往往决定了后期工艺窗口能不能调得开。围绕加速电压稳定度与保护速度，下面把工况核算、参数确认和型号选择串成一条线。",
+  "body": [
+   "100kV 10A 高压双极性脉冲电源：在电子束项目里，高压脉冲电源的选型往往决定了后期工艺窗口能不能调得开。围绕加速电压稳定度与保护速度，下面把工况核算、参数确认和型号选择串成一条线。",
+   "电子束对电源的核心要求是加速电压稳定度与保护速度，现场常见的问题是打火、电压波动、束流不稳。",
+   "NH-HV系列的定位可以概括为：NH-HV 系列高压脉冲电源覆盖 1 kV–150 kV 电压档位，由高压脉冲变压器升压与固态开关组合而成，支持单极性与双极性输出，内置打火检测与微秒级快速关断保护，适用于等离子体放电、静电除尘、加速器、离子注入与激光泵浦等高压脉冲负载。选型时重点核对多重保护与档位化输出，并对照「脉冲宽度：100 ns–10 ms（按机型）」「输出峰值电流：按工况与负载阻抗定制」等指标。",
+   "以输出 80 kV、重复频率 100 Hz、脉宽 20 μs 为例：占空比约 0.2%，若峰值电流 20 A，则平均功率约 3.2 kW、单脉冲能量约 32.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HV 系列中选择 100 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "选型建议分四步走：① 列出工件面积、目标电流密度或目标功率，算出平均电流与峰值电流；② 按工艺确定占空比的大致范围；③ 核对电压、冷却方式和保护功能；④ 把「电源输出端靠近负载布置，采用低电感同轴输出并设打火快速关断」写进工艺方案再谈报价。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合电子束工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "How to choose a High Voltage Pulse Power Supply for Electron beam: duty cycle explained",
+  "en_summary": "Electron beam is a typical application for the High Voltage Pulse Power Supply. The main requirement is duty cycle, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Electron beam is a typical application for the High Voltage Pulse Power Supply. The main requirement is duty cycle, while common field issues include uneven results between batches.",
+   "The NH-HV series covers 1 kV to 150 kV with a high-voltage pulse transformer and solid-state switches. Single-polarity and bipolar outputs, arc detection and fast shutdown protection suit plasma discharge, electrostatic precipitators, accelerators, ion implantation and laser pumping.",
+   "With a 80 kV output at 100 Hz and 20 µs pulses (0.2% duty), a 20 A peak gives about 3.2 kW average and 32.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|100kV 10A 高压双极性脉冲电源",
+  "sid": "hv",
+  "scene": "电子束",
+  "kw": "100kV 10A 高压双极性脉冲电源"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "kw": "高压脉冲电源选型",
@@ -27032,10 +27032,10 @@
    "si": 8,
    "sid": "hv",
    "fi": 1,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-01",
+   "id": "n3026"
   },
   {
    "kw": "100kV 10A 固态高压脉冲电源",
@@ -46772,10 +46772,10 @@
    "si": 18,
    "sid": "ns",
    "fi": 3,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-01",
+   "id": "n3024"
   },
   {
    "kw": "双极性高压双极性脉冲电源价格表",
@@ -47120,10 +47120,10 @@
    "si": 12,
    "sid": "bphv",
    "fi": 0,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-01",
+   "id": "n3025"
   },
   {
    "kw": "双极性高压微秒脉冲电源哪家好",

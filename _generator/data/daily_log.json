@@ -128,5 +128,43 @@
    "https://gaoyamaichong.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-31 11:37:47 +0800"
+ },
+ {
+  "date": "2027-01-01",
+  "site": "gy",
+  "count": 3,
+  "ids": [
+   "n3024",
+   "n3025",
+   "n3026"
+  ],
+  "titles": [
+   "双极性高压双极性脉冲电源哪家好：从等离子体推进工况表到占空比的选型清单",
+   "双极性高压微秒脉冲电源型号：材料表面改性工况下的保护阈值核算与NH-BHV系列选型要点",
+   "100kV 10A 高压双极性脉冲电源：从电子束工况表到占空比的选型清单"
+  ],
+  "keywords": [
+   "双极性高压双极性脉冲电源哪家好",
+   "双极性高压微秒脉冲电源型号",
+   "100kV 10A 高压双极性脉冲电源"
+  ],
+  "urls": [
+   "https://gaoyamaichong.nhpwr.com/news/n3024.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n3024.html",
+   "https://gaoyamaichong.nhpwr.com/news/n3025.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n3025.html",
+   "https://gaoyamaichong.nhpwr.com/news/n3026.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n3026.html",
+   "https://gaoyamaichong.nhpwr.com/news/index.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
+  ],
+  "kw": {
+   "total": 4200,
+   "pending": 1197,
+   "used": 3003,
+   "skipped": 0,
+   "updated": "2027-01-01"
+  },
+  "run_at": "2027-01-01 11:51:23 +0800"
  }
 ]
