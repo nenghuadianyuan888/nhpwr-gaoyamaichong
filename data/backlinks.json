@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2027-01-01T16:53:48+08:00",
+  "updated_at": "2027-01-02T16:28:27+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -1775,13 +1775,55 @@
       "http_status": 200,
       "verified_at": "2027-01-01T16:53:48+08:00",
       "error": ""
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "yeet.md",
+      "topic_title": "山东高压微秒脉冲电源选型清单：医疗灭菌工况下的功率余量核算与NH-HVG系列选型要点",
+      "article_url": "https://gaoyamaichong.nhpwr.com/news/n3029.html",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "",
+      "status": "failed",
+      "link_verified": false,
+      "rel": "",
+      "http_status": null,
+      "verified_at": "",
+      "error": "RuntimeError: yeet.md HTTP 422: {\"error\":\"Too many recent snapshots link to nhpwr.com. Remove that link, or sign in with GitHub at yeet.md and publish from there.\",\"code\":\"repeated-site\",\"site"
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "rentry.org",
+      "topic_title": "山东高压微秒脉冲电源选型清单：医疗灭菌工况下的功率余量核算与NH-HVG系列选型要点",
+      "article_url": "https://gaoyamaichong.nhpwr.com/news/n3029.html",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "https://rentry.org/h7xfpr9r",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2027-01-02T16:28:24+08:00",
+      "error": ""
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "markdown.page",
+      "topic_title": "山东高压微秒脉冲电源选型清单：医疗灭菌工况下的功率余量核算与NH-HVG系列选型要点",
+      "article_url": "https://gaoyamaichong.nhpwr.com/news/n3029.html",
+      "target_url": "https://gaoyamaichong.nhpwr.com/",
+      "public_url": "https://markdown.page/dZHjzqiM",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2027-01-02T16:28:27+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 119,
-    "published": 99,
+    "total": 122,
+    "published": 101,
     "submitted_unverified": 3,
-    "failed": 16,
+    "failed": 17,
     "platforms": [
       "activesearchresults",
       "chipjourney",
