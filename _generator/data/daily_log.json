@@ -166,5 +166,43 @@
    "updated": "2027-01-01"
   },
   "run_at": "2027-01-01 11:51:23 +0800"
+ },
+ {
+  "date": "2027-01-02",
+  "site": "gy",
+  "count": 3,
+  "ids": [
+   "n3027",
+   "n3028",
+   "n3029"
+  ],
+  "titles": [
+   "单极性固态高压脉冲电源选型：从激光泵浦工况表到输出波形的选型清单",
+   "20kW正负脉冲高压双极性脉冲电源：加速器工况下的平均电流核算与NH-NS系列选型要点",
+   "山东高压微秒脉冲电源选型清单：医疗灭菌工况下的功率余量核算与NH-HVG系列选型要点"
+  ],
+  "keywords": [
+   "单极性固态高压脉冲电源选型",
+   "20kW正负脉冲高压双极性脉冲电源",
+   "山东高压微秒脉冲电源选型清单"
+  ],
+  "urls": [
+   "https://gaoyamaichong.nhpwr.com/news/n3027.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n3027.html",
+   "https://gaoyamaichong.nhpwr.com/news/n3028.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n3028.html",
+   "https://gaoyamaichong.nhpwr.com/news/n3029.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/n3029.html",
+   "https://gaoyamaichong.nhpwr.com/news/index.html",
+   "https://gaoyamaichong.nhpwr.com/en/news/index.html"
+  ],
+  "kw": {
+   "total": 4200,
+   "pending": 1194,
+   "used": 3006,
+   "skipped": 0,
+   "updated": "2027-01-02"
+  },
+  "run_at": "2027-01-02 11:27:08 +0800"
  }
 ]

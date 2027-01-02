@@ -84469,5 +84469,86 @@
   "sid": "hv",
   "scene": "电子束",
   "kw": "100kV 10A 高压双极性脉冲电源"
+ },
+ {
+  "id": "n3027",
+  "date": "2027-01-02",
+  "cat": "选型指南",
+  "img": "p9",
+  "title": "单极性固态高压脉冲电源选型：从激光泵浦工况表到输出波形的选型清单",
+  "summary": "单极性固态高压脉冲电源选型：签合同前把高压脉冲电源的关键参数、接口和保护要求落到纸面上，是激光泵浦项目顺利交付的前提。",
+  "body": [
+   "单极性固态高压脉冲电源选型：签合同前把高压脉冲电源的关键参数、接口和保护要求落到纸面上，是激光泵浦项目顺利交付的前提。",
+   "在激光泵浦中，工艺人员最关心的指标是单脉冲能量与重复频率稳定；一旦参数与负载不匹配，容易出现能量输出下降、抖动、灯寿命缩短。",
+   "NH-HV系列的定位可以概括为：NH-HV 系列高压脉冲电源覆盖 1 kV–150 kV 电压档位，由高压脉冲变压器升压与固态开关组合而成，支持单极性与双极性输出，内置打火检测与微秒级快速关断保护，适用于等离子体放电、静电除尘、加速器、离子注入与激光泵浦等高压脉冲负载。选型时重点核对高压绝缘结构与档位化输出，并对照「脉冲频率：1 Hz–100 kHz（按机型）」「输出电压：1–150 kV（分档可选）」等指标。",
+   "以输出 40 kV、重复频率 50 Hz、脉宽 10 μs 为例：占空比约 0.05%，若峰值电流 500 A，则平均功率约 10.0 kW、单脉冲能量约 200.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HV 系列中选择 50 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "技术协议建议写明：额定功率、输出电压、平均与峰值电流、输出波形范围、波形与极性、冷却方式、保护功能、通讯接口、验收方法与质保期。根据灯管参数确定预燃与脉冲波形，做好能量回收与散热；并注明参数以合同技术协议为准。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合激光泵浦工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Acceptance testing of a High Voltage Pulse Power Supply for Laser pumping",
+  "en_summary": "Laser pumping is a typical application for the High Voltage Pulse Power Supply. The main requirement is output waveform, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Laser pumping is a typical application for the High Voltage Pulse Power Supply. The main requirement is output waveform, while common field issues include process drift and extra heat in the tank.",
+   "The NH-HV series covers 1 kV to 150 kV with a high-voltage pulse transformer and solid-state switches. Single-polarity and bipolar outputs, arc detection and fast shutdown protection suit plasma discharge, electrostatic precipitators, accelerators, ion implantation and laser pumping.",
+   "With a 40 kV output at 50 Hz and 10 µs pulses (0.05% duty), a 500 A peak gives about 10.0 kW average and 200.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|单极性固态高压脉冲电源选型",
+  "sid": "hv",
+  "scene": "激光泵浦",
+  "kw": "单极性固态高压脉冲电源选型"
+ },
+ {
+  "id": "n3028",
+  "date": "2027-01-02",
+  "cat": "选型指南",
+  "img": "p3",
+  "title": "20kW正负脉冲高压双极性脉冲电源：加速器工况下的平均电流核算与NH-NS系列选型要点",
+  "summary": "20kW正负脉冲高压双极性脉冲电源：在加速器项目里，纳秒脉冲电源的选型往往决定了后期工艺窗口能不能调得开。围绕脉冲平顶度与打火保护，下面把工况核算、参数确认和型号选择串成一条线。",
+  "body": [
+   "20kW正负脉冲高压双极性脉冲电源：在加速器项目里，纳秒脉冲电源的选型往往决定了后期工艺窗口能不能调得开。围绕脉冲平顶度与打火保护，下面把工况核算、参数确认和型号选择串成一条线。",
+   "加速器的典型难点在于脉冲平顶度与打火保护。如果处理不好，通常会表现为平顶跌落、打火冲击大、重复频率不稳。",
+   "针对这类需求，可参考NH-NS系列：NH-NS 系列纳秒脉冲电源输出脉宽 10 ns–500 ns、上升沿小于 50 ns，采用固态 Marx 与同轴输出设计，适用于介质阻挡放电（DBD）等离子体、等离子刻蚀、电化学加工、电火花加工与加速器等对陡沿和短脉宽有要求的场合。该系列在结构上强调脉冲串模式与能量限制，典型参数如「峰值功率：按机型，可至 MW 级」「保护功能：过压 / 过流 / 过温 / 打火」。",
+   "以输出 60 kV、重复频率 5000 Hz、脉宽 10 μs 为例：占空比约 5%，若峰值电流 10 A，则平均功率约 30.0 kW、单脉冲能量约 6.0 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-NS 系列中选择 60 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "实际操作中，可按“算需求—定波形—核冷却—签协议”的顺序推进。需要提醒的是，选用固态 Marx 或高压脉冲变压器方案，设置能量限制与打火保护；同时给纳秒脉冲电源的平均电流留出调整余量，避免量产时没有优化空间。",
+   "如果项目正在选型或改造阶段，建议先把脉冲平顶度与打火保护相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "How to choose a Nanosecond Pulse Power Supply for Particle accelerator: average current explained",
+  "en_summary": "Particle accelerator is a typical application for the Nanosecond Pulse Power Supply. The main requirement is average current, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Particle accelerator is a typical application for the Nanosecond Pulse Power Supply. The main requirement is average current, while common field issues include uneven results between batches.",
+   "The NH-NS nanosecond series delivers 10–500 ns pulses with rise time below 50 ns using solid-state Marx topology and coaxial output, for DBD plasma, plasma etching, ECM, EDM and accelerator applications.",
+   "With a 60 kV output at 5000 Hz and 10 µs pulses (5% duty), a 10 A peak gives about 30.0 kW average and 6.0 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|20kW正负脉冲高压双极性脉冲电源",
+  "sid": "ns",
+  "scene": "加速器",
+  "kw": "20kW正负脉冲高压双极性脉冲电源"
+ },
+ {
+  "id": "n3029",
+  "date": "2027-01-02",
+  "cat": "选型指南",
+  "img": "p23",
+  "title": "山东高压微秒脉冲电源选型清单：医疗灭菌工况下的功率余量核算与NH-HVG系列选型要点",
+  "summary": "山东高压微秒脉冲电源选型清单：在医疗灭菌项目里，高压脉冲发生器的选型往往决定了后期工艺窗口能不能调得开。围绕等离子体均匀性与温度控制，下面把工况核算、参数确认和型号选择串成一条线。",
+  "body": [
+   "山东高压微秒脉冲电源选型清单：在医疗灭菌项目里，高压脉冲发生器的选型往往决定了后期工艺窗口能不能调得开。围绕等离子体均匀性与温度控制，下面把工况核算、参数确认和型号选择串成一条线。",
+   "做好医疗灭菌的关键，是围绕等离子体均匀性与温度控制把电源参数与负载特性、冷却及外部条件放在一起考虑，否则低温灭菌不彻底、灭菌剂残留、放电不均就会反复出现。",
+   "以NH-HVG系列高压脉冲发生器为例：NH-HVG 系列高压脉冲发生器是面向系统集成与实验室的高压脉冲源模块，输出 1 kV–30 kV，支持面板设定、外部触发与同步输出，可作为等离子体电源、加速器前端与测试台的核心脉冲单元，也可多台并联扩展。其特点包括模块化结构、多重保护；参数方面，保护功能：过压 / 过流 / 过温 / 打火，冷却方式：强迫风冷。具体型号可按工况进一步确认。",
+   "以输出 20 kV、重复频率 100 Hz、脉宽 5 μs 为例：占空比约 0.05%，若峰值电流 5 A，则平均功率约 0.05 kW、单脉冲能量约 0.5 J。选型时额定电压留 10%–20% 绝缘余量，并确认打火保护的检测阈值、关断速度与自动重投间隔。按上述核算，可在 NH-HVG 系列中选择 30 kV 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "选型建议分四步走：① 列出工件面积、目标电流密度或目标功率，算出平均电流与峰值电流；② 按工艺确定功率余量的大致范围；③ 核对电压、冷却方式和保护功能；④ 把「采用脉冲或双极性输出，控制功率密度并用温度传感器联动」写进工艺方案再谈报价。",
+   "文中给出的区间为工程经验参考，最终参数以双方确认的技术协议为准。需要进一步核算时，可提供工件面积、电压、电流与节拍等条件，由济南能华机电工程师协助确认。"
+  ],
+  "en_title": "How to choose a High Voltage Pulse Generator for Plasma sterilization: power margin explained",
+  "en_summary": "Plasma sterilization is a typical application for the High Voltage Pulse Generator. The main requirement is power margin, while common field issues include reproducibility problems when parameters are copied from another line.",
+  "en_body": [
+   "Plasma sterilization is a typical application for the High Voltage Pulse Generator. The main requirement is power margin, while common field issues include reproducibility problems when parameters are copied from another line.",
+   "The NH-HVG high voltage pulse generator is a modular pulse source for system integration and laboratories: 1 kV to 30 kV, front-panel setting, external trigger and sync output, stackable for higher output.",
+   "With a 20 kV output at 100 Hz and 5 µs pulses (0.05% duty), a 5 A peak gives about 0.05 kW average and 0.5 J per pulse. Keep 10–20% voltage insulation margin and define arc detection, shutdown speed and retry settings. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|山东高压微秒脉冲电源选型清单",
+  "sid": "hvg",
+  "scene": "医疗灭菌",
+  "kw": "山东高压微秒脉冲电源选型清单"
  }
 ]

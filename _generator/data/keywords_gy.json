@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "kw": "高压脉冲电源选型",
@@ -9548,10 +9548,10 @@
    "si": 14,
    "sid": "hvg",
    "fi": 2,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-02",
+   "id": "n3029"
   },
   {
    "kw": "高压微秒脉冲电源推荐",
@@ -33032,10 +33032,10 @@
    "si": 6,
    "sid": "ns",
    "fi": 3,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-02",
+   "id": "n3028"
   },
   {
    "kw": "20kW正负脉冲固态高压脉冲电源",
@@ -48044,10 +48044,10 @@
    "si": 9,
    "sid": "hv",
    "fi": 1,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-02",
+   "id": "n3027"
   },
   {
    "kw": "单极性固态高压脉冲电源参数",
